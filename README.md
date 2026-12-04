@@ -39,8 +39,8 @@ an application, or clone this repository to work across languages.
 
 | Language | Repository and guide | Integration | What you get |
 |---|---|---|---|
-| JavaScript and TypeScript | [diesis-js](diesis-js/README.md) | viem; generated viem, wagmi, ethers, and web3.js bindings | Native RPC actions, signing helpers, contract bindings, addresses, and chain definitions. Package `@diesis/sdk`. |
-| Python | [diesis-py](diesis-py/README.md) | web3.py | A Diesis client, native RPC methods, signing helpers, contract ABIs, addresses, and chain definitions. Distribution `diesis-sdk`, import `diesis`. |
+| JavaScript and TypeScript | [diesis-js](diesis-js/README.md) | viem; generated viem, wagmi, ethers, and web3.js bindings | Native RPC actions, classical and post-quantum signing helpers (`@diesis/sdk/pqc` for ML-DSA `0x70` and SLH-DSA, X-Wing shielded notes), contract bindings, addresses, and chain definitions. Package `@diesis/sdk`. |
+| Python | [diesis-py](diesis-py/README.md) | web3.py | A Diesis client, native RPC methods, classical and post-quantum signing helpers (`diesis.pqc` for ML-DSA `0x70`, hybrid key binding, and SLH-DSA), contract ABIs, addresses, and chain definitions. Distribution `diesis-sdk`, import `diesis`. |
 | Rust | [diesis-rs](diesis-rs/README.md) | alloy | Typed contract calls, events, errors, and tuples, with addresses and chain definitions. Crate `diesis`. |
 | Go | [diesis-go](diesis-go/README.md) | go-ethereum | Contract ABIs, typed parameters, selectors, event topics, addresses, and chain definitions. Module `github.com/0xDiesis/diesis-go`. |
 | Swift | [diesis-swift](diesis-swift/README.md) | web3swift | Contract ABIs and typed parameters, events, errors, and tuples, with addresses and chain definitions. Product `Diesis`. |
@@ -51,8 +51,9 @@ an application, or clone this repository to work across languages.
 | Solidity | [diesis-sol](diesis-sol/README.md) | Foundry or Hardhat | Contract interfaces with structs, events, and errors, plus system address and chain ID constants. |
 
 The SDKs have different capabilities. TypeScript and Python provide Diesis-specific
-RPC and signing helpers alongside contract access. The other application SDKs
-focus on generated contract bindings and their language's Ethereum tooling.
+RPC, classical signing, and post-quantum ML-DSA/SLH-DSA helpers alongside contract
+access. The other application SDKs focus on generated contract bindings and their
+language's Ethereum tooling.
 q/kdb+ provides event decoding, with no RPC or transaction submission.
 Solidity interfaces call system contracts from your own contracts.
 
