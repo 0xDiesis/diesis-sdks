@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "contractsRepository": "https://github.com/0xDiesis/diesis-contracts",
-  "contractsRevision": "f0f9df1408efcf9bd8b996266ec91504e5e1e372",
+  "contractsRevision": "784a7dd47eab541d72aa684e4bc352db291dbc82",
   "compilerVersion": "0.8.38+commit.e7a91fc7.solar.0.3.0",
   "generator": {
     "version": "abi-typegen 0.9.3",
@@ -92,17 +92,17 @@
     {
       "name": "DiesisStaking",
       "source": "src/DiesisStaking.sol",
-      "abiSha256": "20eff9a779c29621d97b46cac29c9d5dea7c10737eb3a250f9effd2ec380e631"
+      "abiSha256": "afb880e9a2539d0b11f906b8f198bc609582dd8d5c441e9bca3649efecb5228c"
     },
     {
       "name": "DiesisEpochAuthority",
       "source": "src/epoch/DiesisEpochAuthority.sol",
-      "abiSha256": "953ed3c4c83f1c02a8b90d2924527dbdbb3e28c68435cc4b4bbcce9fd3fa95ee"
+      "abiSha256": "a1a152fd85030b14ec62892eee4bbefe986c4ddc038618f195b8461b676770b9"
     },
     {
       "name": "DiesisPatron",
       "source": "src/DiesisPatron.sol",
-      "abiSha256": "f7c524989dc1c00295cd5ebb292b12e9329b25ee3228259814c69070a53dc5ac"
+      "abiSha256": "9fefecdbabce9dc7f1161e185618091444856ae13e27173529fe42a8145a3568"
     },
     {
       "name": "DiesisConfig",
@@ -112,7 +112,7 @@
     {
       "name": "DiesisGovernanceTimelock",
       "source": "src/governance/DiesisGovernanceTimelock.sol",
-      "abiSha256": "e4b093764aa64dfb86f2235379aac8a0ab57f052c4e84affe434dda0eab9837e"
+      "abiSha256": "f8e502c4e80ca61b18a44c409c3ee2b3b0a5ef6e63000e68eb42276120ef92d6"
     },
     {
       "name": "DiesisCoreVault",
@@ -132,7 +132,7 @@
     {
       "name": "IDiesisPosition",
       "source": "src/liquid/interfaces/IDiesisPosition.sol",
-      "abiSha256": "71f2a8d5f6809a84ed6cf3eb81581b4ae71498fd49a50f6e7092aaa455beddf8"
+      "abiSha256": "29b490ab7d7114e26228d08a973c724e09a5750c5879e3f481d344175669f778"
     },
     {
       "name": "IValidatorShare",
@@ -227,7 +227,7 @@
     {
       "name": "DiesisNameVerifier",
       "source": "src/names/DiesisNameVerifier.sol",
-      "abiSha256": "a07cdc426a1826b5c9472feedaa4bad59af19cac65489caf9c8678adfc7dd592"
+      "abiSha256": "50e6e93d1f9e764eb63f2491a6e9ec57bdf70a85b51ca84d70b139312bab5adc"
     },
     {
       "name": "DiesisNamePolicy",
@@ -237,7 +237,7 @@
     {
       "name": "DiesisSecurityAccount",
       "source": "src/accounts/DiesisSecurityAccount.sol",
-      "abiSha256": "0d1bb7f5d18d81de6222f3ff11045479061c3c8176e0a8918442e9d5ef6eb1e1"
+      "abiSha256": "27d774461154826677b3cd673f092e054bd8d3d0ecc4cc9c1a08e0a58cd38628"
     },
     {
       "name": "DiesisSecurityAccountFactory",
